@@ -1,0 +1,7 @@
+<div class="grid">
+  <div class="ph g-keluarga"><img src="keluarga.jpg" alt="Foto keluarga lima orang dengan busana abu-abu" loading="lazy"><span>Keluarga</span></div>
+  <div class="ph g-wisuda"><img src="wisuda.jpg" alt="Foto wisuda dengan toga hitam dan ungu" loading="lazy"><span>Wisuda</span></div>
+  <div class="ph g-potret"><img src="potret.jpg" alt="Foto potret empat orang dengan busana hitam" loading="lazy"><span>Potret</span></div>
+  <div class="ph g-couple"><img src="couple_1.jpg" alt="Foto couple hitam putih dengan dasi terikat" loading="lazy"><span>Couple</span></div>
+  <div class="ph g-produk"><img src="produk.jpg" alt="Foto empat orang berseragam hitam kancing emas" loading="lazy"><span>Produk</span></div>
+</div>
